@@ -1,8 +1,6 @@
 # Voucher Funding API docs
 
-## Merchant API Page: 
-
-https://github.com/shopware/portal/wiki/Merchant-API
+### [Merchant API Page](https://github.com/shopware/portal/wiki/Merchant-API)
 
 **1. Get a list of all sold vouchers: **
 

@@ -9,53 +9,37 @@ _Requires header `sw-access-key` and `sw-context-token` from login_
 
  `GET /merchant-api/v1/voucher-funding/sold/vouchers`
  
+| Parameter | Type | Description |
+| :--- | :--- | :--- |
+| `limit` | `int` | Limit Response data (Default: 10) |
+| `offset` | `int` | Offset Response data (Default: 0) |
+| `page` | `int` | Using page instead of offset |
+
+
 **Response**
 ```json
 {
-  "data": {
-    "388e8019afd445f294b46313dc4b3eb1": {
+  "data": [
+    {
       "orderLineItemId": "a10f7cd664854649901965c57b0b57c8",
-      "merchantId": "388e8019afd445f294b46313dc4b3eb1",
-      "name": "Demo",
-      "code": "12345",
+      "name": "100 Euro Voucher",
+      "code": "YKOZYBA96J",
       "value": {
-        "price": 800.8403361344538,
-        "taxRules": [
-          {
-            "taxRate": 19,
-            "percentage": 100,
-            "extensions": []
-          }
-        ],
-        "quantity": 6,
-        "isCalculated": true,
-        "precision": 2,
-        "referencePriceDefinition": null,
-        "listPrice": null,
-        "extensions": [],
-        "type": "quantity"
+          "price": 100,
+          "filter": null,
+          "precision": 2,
+          "extensions": [],
+          "type": "absolute"
       },
       "redeemedAt": "2020-03-30T05:06:06+00:00",
       "orderLineItem": null,
-      "merchant": null,
-      "_uniqueIdentifier": "388e8019afd445f294b46313dc4b3eb1",
-      "versionId": null,
-      "translated": [],
       "createdAt": "2020-03-27T15:17:56+00:00",
       "updatedAt": "2020-03-30T05:06:06+00:00",
-      "extensions": {
-        "foreignKeys": {
-          "_uniqueIdentifier": null,
-          "versionId": null,
-          "translated": [],
-          "createdAt": null,
-          "updatedAt": null,
-          "extensions": []
-        }
-      },
+      "redeemedAt": "2020-03-30T05:06:06+00:00",
       "id": "388e8019afd445f294b46313dc4b3eb1"
     }
-  }
+  ],
+  "total": 5
 }
 ```
 
@@ -156,8 +140,7 @@ _Requires header sw-access-key and sw-context-token from login_
 
 ```json
 {
-  "code": 200,
-  "Content": "Redeem voucher successfully"
+  "data": "Redeem voucher successfully"
 }
 ```
 

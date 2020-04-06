@@ -37,7 +37,8 @@ _Requires header `sw-access-key` and `sw-context-token` from login_
       "updatedAt": "2020-03-30T05:06:06+00:00",
       "redeemedAt": "2020-03-30T05:06:06+00:00",
       "id": "388e8019afd445f294b46313dc4b3eb1"
-    }
+    },
+    ...
   ],
   "total": 5
 }
